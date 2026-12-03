@@ -27,7 +27,7 @@ An interactive **Power BI dashboard** featuring dynamic flip-style football play
 ## 🔗 Project Links
 
 * 💼 [View LinkedIn Post](https://lnkd.in/p/dHX76z-a)
-* 🌐 [View Portfolio](YOUR-PORTFOLIO-LINK)
+* 🌐 [View Portfolio](asifnasir20.github.io)
 
 ## 👨‍💻 Author
 
